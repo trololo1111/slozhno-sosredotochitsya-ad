@@ -7,7 +7,7 @@
   --heading: var(--text, #353430);
   --highlight-text: var(--text, #353430);
   --display-color: #ffc2e6;
-  --shadow: #ff0070;
+  --shadow: var(--accent, #ff8dcb);
   --record-display: none;
 }
 
@@ -21,7 +21,14 @@
     --heading: var(--text, #353430);
     --highlight-text: var(--text, #353430);
     --display-color: #ffc2e6;
-    --shadow: #ff0070;
+    --shadow: var(--accent, #ff8dcb);
     --record-display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  :root,
+  :root.theme-light {
+    --shadow: #ff0070;
   }
 }

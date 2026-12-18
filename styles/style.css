@@ -82,7 +82,7 @@
 .header__theme-menu-button {
   display: block;
   border: none;
-  padding: 1.5px 13px;
+  padding: 4px 13px;
   outline-offset: -1px;
   line-height: 1;
   text-transform: lowercase;
